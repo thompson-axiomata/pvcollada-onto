@@ -1,3 +1,31 @@
+<!-- Copyright © 2026 Thompson Axiomata LLC — Brent Alexander Thompson. All rights reserved. -->
+<p align="center"><img src=".github/brand-mark.svg" width="72" alt="Thompson Axiomata"></p>
+
+<p align="center"><b>by <a href="https://thompsonaxiomata.com/about?utm_source=github&utm_medium=readme&utm_campaign=pvcollada-onto">Brent Alexander Thompson</a> · <a href="https://thompsonaxiomata.com/?utm_source=github&utm_medium=readme&utm_campaign=pvcollada-onto">Thompson Axiomata LLC</a></b><br><a href="https://thompsonaxiomata.com/services?utm_source=github&utm_medium=readme&utm_campaign=pvcollada-onto">Services</a> · <a href="https://thompsonaxiomata.com/offerings/?utm_source=github&utm_medium=readme&utm_campaign=pvcollada-onto">Offerings</a> · <a href="https://learn.thompsonaxiomata.com/?utm_source=github&utm_medium=readme&utm_campaign=pvcollada-onto">Learn</a> · <a href="https://demo.thompsonaxiomata.com/?utm_source=github&utm_medium=readme&utm_campaign=pvcollada-onto">Demos</a> · <a href="https://thompsonaxiomata.com/contact?service=Ontology+Development&utm_source=github&utm_medium=readme&utm_campaign=pvcollada-onto">Book a call</a></p>
+
+> **Worked example of the Thompson Axiomata W3ID standard (TA-W3ID-001).** This ontology has a permanent, content-negotiated IRI, [`https://w3id.org/pvcollada/`](https://w3id.org/pvcollada/), registered through [perma-id/w3id.org PR #6066](https://github.com/perma-id/w3id.org/pull/6066). Forked with full history from [TheAlgoDev/pvcollada-onto](https://github.com/TheAlgoDev/pvcollada-onto).
+
+<p align="center"><img src="figures/how-it-works.png" width="860" alt="Publish the ontology, register an .htaccess on w3id.org, and w3id.org 303-redirects RDF clients to Turtle and browsers to the docs"></p>
+
+## The method: a permanent IRI in three steps
+
+1. **Publish.** The Turtle file (`ontology/pvcollada_onto.ttl`, served from GitHub raw) and WIDOCO docs (GitHub Pages) are live over HTTPS, and the ontology declares `https://w3id.org/pvcollada/` as its IRI.
+2. **Register.** A pull request to [perma-id/w3id.org](https://github.com/perma-id/w3id.org) adds `ids/pvcollada/.htaccess` with a maintainer contact block. A copy of the rules lives here in [`w3id/.htaccess`](w3id/.htaccess).
+3. **Resolve.** w3id.org reads the `Accept` header and answers `303 See Other`:
+
+| Request | Goes to |
+|---|---|
+| `curl -L -H "Accept: text/turtle" https://w3id.org/pvcollada/` (also RDF/XML, N-Triples, JSON-LD) | `ontology/pvcollada_onto.ttl` |
+| A browser opening `https://w3id.org/pvcollada/` | [WIDOCO documentation](https://thealgodev.github.io/pvcollada-onto/) |
+
+<p align="center"><img src="figures/w3id-resolves.png" width="860" alt="https://w3id.org/pvcollada/ opened in a browser lands on the WIDOCO documentation"></p>
+
+**Basis.** The classes are derived from the open [PV-Collada 2.0 XML schema](https://github.com/pvlib/pvcollada) maintained under pvlib (product library, circuit topology, 3-D physical layout) and aligned with MDS-Onto.
+
+> **Thompson Axiomata LLC** registers and maintains permanent identifiers for client ontologies and vocabularies as part of ontology engagements. [Talk to Brent Alexander Thompson](https://thompsonaxiomata.com/contact?service=Ontology+Development&utm_source=github&utm_medium=readme&utm_campaign=pvcollada-onto).
+
+---
+
 # PV-Collada Ontology (`pvcollada_onto.ttl`)
 
 <p align="center">
@@ -143,3 +171,8 @@ Add `mcp/claude_desktop_config.json` to your Claude Desktop config to enable sem
 **Interoperability** — the MDS-Onto alignment means PV-Collada data can be queried and reasoned over alongside materials science datasets in the broader MDS ecosystem.
 
 **Extensibility** — add new component types by subclassing existing roots; SHACL shapes validate conformance automatically.
+
+---
+
+Created and maintained by **Brent Alexander Thompson**, founder of **[Thompson Axiomata LLC](https://thompsonaxiomata.com/?utm_source=github&utm_medium=readme&utm_campaign=pvcollada-onto)**: data governance, ontology and AI consulting. [Ontology Development](https://thompsonaxiomata.com/services/ontology-development?utm_source=github&utm_medium=readme&utm_campaign=pvcollada-onto) · [Contact](https://thompsonaxiomata.com/contact?service=Ontology+Development&utm_source=github&utm_medium=readme&utm_campaign=pvcollada-onto) · [About](https://thompsonaxiomata.com/about?utm_source=github&utm_medium=readme&utm_campaign=pvcollada-onto)
+<!-- Thompson Axiomata LLC — Brent Alexander Thompson -->
