@@ -66,6 +66,7 @@ The PV-Collada Ontology is an OWL 2 vocabulary designed to formalize the represe
 | **OOPS! evaluation** | [oopsEval.html](https://thealgodev.github.io/pvcollada-onto/OOPSevaluation/oopsEval.html) |
 | **Persistent IRI** | [https://w3id.org/pvcollada](https://w3id.org/pvcollada) |
 | **Raw Turtle** | [pvcollada_onto.ttl](ontology/pvcollada_onto.ttl) |
+| **Architecture figures** | [ARCHITECTURE.md](ARCHITECTURE.md) |
 
 > The persistent IRI `https://w3id.org/pvcollada` is content-negotiated: RDF clients receive the Turtle file directly; browsers are redirected to the documentation.
 
@@ -88,6 +89,7 @@ pvcollada-onto/
 │   └── docker-compose.yml      # Oxigraph SPARQL endpoint
 ├── widoco-sections/            # Custom HTML sections injected into WIDOCO
 ├── docs/                       # Auto-generated WIDOCO documentation
+├── ARCHITECTURE.md             # Mermaid figures
 ├── w3id/
 │   └── .htaccess               # Content-negotiation rules for w3id.org
 └── .github/workflows/
@@ -95,6 +97,8 @@ pvcollada-onto/
 ```
 
 ## Architecture
+
+Class hierarchy, circuit-to-physical bridge, alignment and pipeline diagrams: **[ARCHITECTURE.md](ARCHITECTURE.md)**.
 
 The ontology covers three interlocking layers:
 
@@ -174,5 +178,5 @@ Add `mcp/claude_desktop_config.json` to your Claude Desktop config to enable sem
 
 ---
 
-Created and maintained by **Brent Alexander Thompson**, founder of **[Thompson Axiomata LLC](https://thompsonaxiomata.com/?utm_source=github&utm_medium=readme&utm_campaign=pvcollada-onto)**: data governance, ontology and AI consulting. [Ontology Development](https://thompsonaxiomata.com/services/ontology-development?utm_source=github&utm_medium=readme&utm_campaign=pvcollada-onto) · [Contact](https://thompsonaxiomata.com/contact?service=Ontology+Development&utm_source=github&utm_medium=readme&utm_campaign=pvcollada-onto) · [About](https://thompsonaxiomata.com/about?utm_source=github&utm_medium=readme&utm_campaign=pvcollada-onto)
+Created and maintained by **Brent Alexander Thompson**, expert ontologist and founder of **[Thompson Axiomata LLC](https://thompsonaxiomata.com/?utm_source=github&utm_medium=readme&utm_campaign=pvcollada-onto)**: data governance, ontology and AI consulting. [Ontology Development](https://thompsonaxiomata.com/services/ontology-development?utm_source=github&utm_medium=readme&utm_campaign=pvcollada-onto) · [Contact](https://thompsonaxiomata.com/contact?service=Ontology+Development&utm_source=github&utm_medium=readme&utm_campaign=pvcollada-onto) · [About](https://thompsonaxiomata.com/about?utm_source=github&utm_medium=readme&utm_campaign=pvcollada-onto)
 <!-- Thompson Axiomata LLC — Brent Alexander Thompson -->

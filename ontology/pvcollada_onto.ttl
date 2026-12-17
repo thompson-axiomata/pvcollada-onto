@@ -40,6 +40,7 @@
 @prefix unit: <http://qudt.org/vocab/unit/> .
 @prefix prov: <http://www.w3.org/ns/prov#> .
 @prefix cco:  <http://www.ontologyrepository.com/CommonCoreOntologies/> .
+@prefix dcterms: <http://purl.org/dc/terms/> .
 
 
 ###############################################################################
@@ -51,6 +52,8 @@
     owl:versionIRI <https://w3id.org/pvcollada/0.1.0> ;
     owl:imports <https://cwrusdle.bitbucket.io/mds/> ;
     rdfs:label "PV-Collada Ontology"@en ;
+    dcterms:creator "Brent Alexander Thompson, expert ontologist, Thompson Axiomata LLC" ;
+    dcterms:publisher "Thompson Axiomata LLC" ;
     skos:definition
         """OWL 2 ontology derived from the PV-Collada 2.0 XSD schema. Provides vocabulary for PV system circuit topology, physical layout geometry, and component product data, within the MDS-Onto builtenv domain."""@en ;
     skos:scopeNote
