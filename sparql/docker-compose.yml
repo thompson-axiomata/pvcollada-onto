@@ -32,7 +32,7 @@ services:
         echo 'Loading pvcollada_onto.ttl...' &&
         wget -qO- --post-file=/ontology/pvcollada_onto.ttl
           --header='Content-Type: text/turtle'
-          'http://oxigraph:7878/store?graph=https://cwrusdle.bitbucket.io/mds/builtenv/pvcollada/' &&
+          'http://oxigraph:7878/store?graph=https://w3id.org/pvcollada/' &&
         echo 'Done.'
       "
     restart: "no"
