@@ -5,6 +5,16 @@
 
 > **Worked example of the Thompson Axiomata W3ID standard (TA-W3ID-001).** This ontology has a permanent, content-negotiated IRI, [`https://w3id.org/pvcollada/`](https://w3id.org/pvcollada/), registered through [perma-id/w3id.org PR #6066](https://github.com/perma-id/w3id.org/pull/6066). Forked with full history from [TheAlgoDev/pvcollada-onto](https://github.com/TheAlgoDev/pvcollada-onto).
 
+<p align="center"><a href="https://thompson-axiomata.github.io/pvcollada-onto/"><img src="https://raw.githubusercontent.com/thompson-axiomata/pvcollada-onto/axiomata-docs/webvowl.png" width="860" alt="WebVOWL graph of PV-Collada Ontology, vocabulary"></a></p>
+
+| | |
+|---|---|
+| **Documentation** | [Term reference with embedded WebVOWL](https://thompson-axiomata.github.io/pvcollada-onto/) · 49 classes, 117 properties |
+| **Persistent IRI** | <https://w3id.org/pvcollada/> ([W3ID](https://w3id.org/)) |
+| **Thompson Axiomata namespace** | <https://thompsonaxiomata.com/ns/pvcollada> |
+| **Atlas record** | <https://thompsonaxiomata.com/atlas/record/pvcollada/> |
+| **License** | [CC BY-SA 4.0](https://github.com/TheAlgoDev/pvcollada-onto) |
+
 <p align="center"><img src="figures/how-it-works.png" width="860" alt="Publish the ontology, register an .htaccess on w3id.org, and w3id.org 303-redirects RDF clients to Turtle and browsers to the docs"></p>
 
 ## The method: a permanent IRI in three steps
