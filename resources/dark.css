@@ -1,0 +1,28 @@
+:root {
+  color-scheme: dark;
+  --bg-status-box: rgb(0, 90, 156);
+  --background-color: #3e3e42;
+  --border: white;
+  --htag-text: #83E9F0;
+  --bg-backlink: #6e6e67;
+  --text-backlink: white;
+  --text-color: rgb(240 240 240);
+  --shadow-color: rgb(240 240 240 / 50%);
+  --accent-color: rgb(0 0 240 / 50%);
+  --owl-bg-pre: rgb(15 15 15);
+  --link: #DDC1F2;
+  --link-visited: #BD7DEE;
+  --link-active: blue;
+  --href-hover: gray;
+  --bg-hlist: #67676E;
+  --bg-description: #535358;
+  --literal:#49C00D;
+  --type-ap: #EB4A4A;
+  --type-op: #75E1FC;
+  --type-dp: #75FA32;
+  --type-ni: #f3cdcd;
+}
+
+
+/* Thompson Axiomata LLC — Brent Alexander Thompson */
+:root{--bg-status-box:#00504e;--htag-text:#54d1c9;--link:#54d1c9;--link-visited:#a7bac7;--background-color:#101920;--border:#4c5d69;--bg-hlist:#19242d;--bg-description:#19242d;--href-hover:#263744;--bg-backlink:#263744}
